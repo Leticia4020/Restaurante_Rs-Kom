@@ -1,0 +1,224 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* CABEÇALHO */
+
+header {
+    height: 50px;
+    background-color: #000;
+    
+    
+}
+
+
+/* CONTEÚDO DO CABEÇALHO */
+
+.header {
+    max-width: 1140px;
+    height: 100px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+
+
+    align-items: center;
+
+
+
+    padding: 0 50px;
+}
+
+.subtitle{
+    background-color: rgba(255, 0, 0, 0.562);
+}
+/* LOGO */
+.subsub h2{
+    font-family: "Lobster", sans-serif;
+    text-align: center;
+    padding: 6px 30px;
+}
+
+.logo h1 {
+    color: white;
+
+    font-family: "Lobster", sans-serif;;
+
+    font-size: 28px;
+}
+
+
+/* PARTE DIFERENTE DO LOGO */
+
+.logo span {
+    color: #00bfff;
+}
+
+
+/* LISTA DO MENU */
+
+.menu ul {
+    display: flex;
+    
+    list-style: none;
+
+    gap: 30px;
+
+    margin: auto;
+    width: 500px;
+
+}
+
+
+/* LINKS */
+
+.menu a {
+    color: white;
+    
+    text-decoration: none;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 16px;
+
+    padding: 10px 5px;
+
+    transition: 0.3s;
+}
+
+
+/* EFEITO AO PASSAR O MOUSE */
+
+.menu a:hover {
+    color: #fafbfc;
+
+    border-bottom: 2px solid #f6f9fa;
+}
+
+
+.banner{
+    width: 100%;
+    height: 600px;
+    background-image: 
+        linear-gradient(
+            rgba(0,0,0,0.498),
+            rgba(0,0,0,0.498)
+        ), url("public/assents/czo.png");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        align-items: center;
+}
+
+.banner-conteudo{
+    width: 100%;
+    max-width: 1140px;
+    margin: auto;
+    padding: 0 30px;
+}
+.banner h2{
+    color: #000;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 52 px;
+    margin-bottom: 20px;
+
+}
+.banner h2 span{
+    color: #00bfff;
+}
+.banner p {
+    color: #ddd;
+    font-family: "Grandstander", cursive;
+    font-size: 20px;
+    margin-bottom: 35px;
+}
+.botao{
+    display: inline-block;
+    background-color:  #ff0000b0;
+    color: #000;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 15px;
+    padding: 14px 15px;
+    transition: 0.3s;
+    text-decoration: none;
+}
+.botao:hover{
+    background-color: #000000;
+    color: #ffffff;
+}
+.sobre{
+    width: 100%;
+    background-color: #ddd;
+    padding: 80px 0;
+
+}
+.sobre-conteudo{
+    width: 1000px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    border: 2px solid #333;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    
+}
+
+.sobre-texto{
+    width: 100%;
+
+}
+
+.sobre-texto ul{
+    padding: 50px;
+}
+.sobre-texto h2{
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 36px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.sobre-texto p{
+    font-family: "Chango", sans-serif;
+    font-size: 15px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    color: #a526267e;
+}
+
+.sobre-texto li{
+    font-family: "Fredoka", sans-serif;
+}
+
+.botaoc{
+    display: inline-block;
+    background-color: #ff0000b0;
+    color: #000;
+    font-family: 'Courier New', Courier, monospace;
+    border-radius: 15px;
+    padding: 14px 15px;
+    transition: 0.3s;
+    text-decoration: none;
+    align-items: center;
+    margin-left: 40%;
+    
+}
+.botaoc:hover{
+    background-color: #000000;
+    color: #ffffff;
+}
+.sobre-imagem{
+    width: 60%;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+
+}
+
+.sobre-imagem img {
+    height: auto;
+    width: 100%;
+}
